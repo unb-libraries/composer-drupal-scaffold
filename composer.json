@@ -3,10 +3,9 @@
   "description": "Metapackage for building Drupal instances in Dockworker",
   "type": "metapackage",
   "require": {
-    "composer/installers": "v2.2.0",
+    "composer/installers": "v2.3.0",
     "cweagans/composer-patches": "1.7.3",
-    "drush/drush": "^12",
-    "webmozart/path-util": "2.3.0"
+    "drush/drush": "^13"
   },
   "license": "MIT",
   "minimum-stability": "stable",
